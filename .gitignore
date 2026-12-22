@@ -1,0 +1,21 @@
+# Listing data: not redistributed (see README, "Platform terms of use")
+scraping/scraping_output*/
+**/scraping_output*/
+clean_scrap*.csv
+bronze*.csv
+*_raw.csv
+
+# Exchange rates (IMF bulk download, too large for GitHub)
+exchange_rates_imf.csv
+
+# Notebook checkpoints and Python cache
+.ipynb_checkpoints/
+__pycache__/
+
+# Environments
+.venv/
+venv/
+.Rprofile
+rjavaenv/
+network_cache/
+cache/
